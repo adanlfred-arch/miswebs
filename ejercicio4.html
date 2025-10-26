@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 4</title>
+
+</head>
+
+<body>
+
+    <section>Sección 1</section>
+    <section>Sección 2</section>
+    <section>Sección 3</section>
+
+    <button onclick="cambiarFondo()">Cambiar fondo</button>
+
+    <script>
+
+        function cambiarFondo() {
+
+            const secciones = document.querySelectorAll("section");
+
+            secciones.forEach(sec => {
+
+                sec.style.backgroundColor = "red";
+                sec.style.padding = "10px";
+                sec.style.margin = "5px";
+                
+            });
+        }
+    </script>
+</body>
+</html>

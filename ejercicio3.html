@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 3</title>
+
+</head>
+
+<body>
+
+    <img src="imagen/pikachu.jpg" alt="Imagen ejemplo" id="imagen">
+    <br>
+
+    <button onclick="mostrarOcultar()">Mostrar / Ocultar</button>
+
+    <script>
+        function mostrarOcultar() {
+            const img = document.querySelector("#imagen");
+            if (img.style.display === "none") {
+                img.style.display = "block";
+            } else {
+                img.style.display = "none";
+            }
+        }
+
+    </script>
+    
+</body>
+</html>
